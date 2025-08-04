@@ -1,4 +1,10 @@
-const App = () =>{
-    return <h1>I am App</h1>
+import Counter from "./Components/Counter";
+import "./style.css";
+
+export default function App() {
+  return (
+    <div className="App">
+      <Counter />
+    </div>
+  );
 }
-export default App;
